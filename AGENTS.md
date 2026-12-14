@@ -40,8 +40,8 @@ upstream to survive the next export: say so in the PR.
 
 - **No dependencies, no bundler.** Plain ES modules and web components; `build.mjs` only copies and
   renames. Keep it that way: the page must keep working from any static host.
-- **No trackers, no third-party requests.** Sounds, fonts and icons are all served from this site.
-  Nothing a visitor does leaves their browser
+- **No third-party requests besides the Tidesight tag added at deploy.** Sounds, fonts and icons are
+  all served from this site. A visitor's data stays in their browser
   (localStorage, under the key in `site.json`).
 - **Sibling sites share an origin** (`mayerwin.github.io`), so they share localStorage and the
   Cache Storage: each site keeps its data under its own key, its "offline done" flag per theme,
